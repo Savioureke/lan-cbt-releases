@@ -1,9 +1,9 @@
 ﻿{
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "build_date":  "2026-12-30",
-    "release_notes":  "Bug fixes, stability improvements, and feature updates.",
-    "host_patch_url":  "https://github.com/Savioureke/lan-cbt-releases/releases/download/v1.0.0/host_patch.zip",
-    "host_patch_sha256":  "54cd3f58951118eadeea48c0562704a586ef01e9444a61a757909c5541106a4b",
-    "student_patch_url":  "https://github.com/Savioureke/lan-cbt-releases/releases/download/v1.0.0/student_patch.zip",
-    "student_patch_sha256":  "eb711cc3ab2663ec4f2720aaee3ef9a450054c89f19fa724311919dff2d7e008"
+    "release_notes":  "Hardware-locked Ed25519 Host licensing, pre-filled license portal URL, and favicon updates.",
+    "host_patch_url":  "https://github.com/Savioureke/lan-cbt-releases/releases/download/v1.0.1/host_patch.zip",
+    "host_patch_sha256":  "d13e03c072227863efd996211fb255a64a8d632960d1d98d3aa75c1ccfe8583c",
+    "student_patch_url":  "https://github.com/Savioureke/lan-cbt-releases/releases/download/v1.0.1/student_patch.zip",
+    "student_patch_sha256":  "9b627344d4ff13c9934bcd436b2b4b07dc39da22e4748e0981bc406e601231d7"
 }

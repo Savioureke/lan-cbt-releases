@@ -1,9 +1,9 @@
 ﻿{
-    "version":  "1.0.1",
+    "version":  "1.0.2",
     "build_date":  "2026-12-30",
-    "release_notes":  "Hardware-locked Ed25519 Host licensing, pre-filled license portal URL, and favicon updates.",
-    "host_patch_url":  "https://github.com/Savioureke/lan-cbt-releases/releases/download/v1.0.1/host_patch.zip",
-    "host_patch_sha256":  "d13e03c072227863efd996211fb255a64a8d632960d1d98d3aa75c1ccfe8583c",
-    "student_patch_url":  "https://github.com/Savioureke/lan-cbt-releases/releases/download/v1.0.1/student_patch.zip",
-    "student_patch_sha256":  "9b627344d4ff13c9934bcd436b2b4b07dc39da22e4748e0981bc406e601231d7"
+    "release_notes":  "Extraction README, Exam Mode layout, clearer assessment/sync labels, and JAMB subject pre-selection.",
+    "host_patch_url":  "https://github.com/Savioureke/lan-cbt-releases/releases/download/v1.0.2/host_patch.zip",
+    "host_patch_sha256":  "3ead81f14c20b48238ef452a16d176ad497a863aade43fac26ea76c6c494cf58",
+    "student_patch_url":  "https://github.com/Savioureke/lan-cbt-releases/releases/download/v1.0.2/student_patch.zip",
+    "student_patch_sha256":  "e590625c93ab650a9763462b9895aef298be3be55d29ebb7847d75c0c110cf2b"
 }
